@@ -50,7 +50,7 @@ class _MyWidgetState extends State<MyWidget> {
       appBar: AppBar(
         backgroundColor: Colors.black,
         title: Text(
-          'Hello',
+          'Hello World',
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
       ),
